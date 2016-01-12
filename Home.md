@@ -12,6 +12,8 @@ Usuario Ya Registrado
 
 "derecho" => true
 
+________
+
 
 Usuarios Para Probar Registro
 
