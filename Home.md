@@ -25,6 +25,7 @@ Usuarios Para Probar Registro
 
 "derecho" => true
 
+________
 
 "nombre" => "Laura", #Laura Torres Lima 12-02-85
 
@@ -35,6 +36,7 @@ Usuarios Para Probar Registro
 "curp" => "TOLL850212MMCRMR00",
 
 "derecho" => true
+________
 
 
 "nombre" => "Moshe", # Moshe Kasher Leggero 06-07-79 ESTE USUARIO NO PUEDE REGISTRARSE PESE A ENCONTRARSE EN LA BASE DE DATOS. ESTO ES PARA DEMOSTRAR PERSONAS INSCRITAS PERO SIN DERECHO A SERVICIO.
