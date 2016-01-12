@@ -1,22 +1,28 @@
-Propuesta #CHKTenlinea de Volt Studios
+Ver Readme 
 
-Nuestra propuesta esta compuesta por:
-
-1. Video de 2 mins demostrando prototipo funcional (Web de Paciente, Web de Enfermera, Web de Admin, y Movil nativo para paciente)
-
-2. Prototipo  con Front End (UX/UI) Web responsivo para Pacientes conectado a Backend Funcional en Phoenix. Repositorio en [X] y URL en [X] lista de usuarios para probar aquí [X]
-
-3. Prototipo de Front End (UX/UI) en movil simulado, URL para probar en [X]
-
-4. Prototipo de UI en iOS. Repositorio en [X]
-
-5. Guia de Usuario para el Proyecto Potencial Completo [LINK]
-
-6. Plan de Trabajo Detallado [URL]
-
-7. Diagrama de GANTT del Plan de Trabajo [URL]
-
-8. Documento de Especificaciones de Sistema [LINK]
+Usuario Ya Registrado
+"nombre" => "Aldo", # Aldo Camarena Ramirez 20-09-91
+"apaterno" => "Camarena", 
+"nss" => "12345678990", 
+"curp" => "B",
+"derecho" => true
 
 
-Preguntas Frecuentes
+Usuarios Para Probar Registro
+"nombre" => "Diego", # Diego Gonzalez Boneta 29-11-90
+"apaterno" => "Gonzalez", 
+"nss" => "10101010101", 
+"curp" => "GOBD901129HMCNNG00",
+"derecho" => true
+
+"nombre" => "Laura", #Laura Torres Lima 12-02-85
+"apaterno" => "Torres", 
+"nss" => "10101010102", 
+"curp" => "TOLL850212MMCRMR00",
+"derecho" => true
+
+"nombre" => "Moshe", # Moshe Kasher Leggero 06-07-79 ESTE USUARIO NO PUEDE REGISTRARSE PESE A ENCONTRARSE EN LA BASE DE DATOS. ESTO ES PARA DEMOSTRAR PERSONAS INSCRITAS PERO SIN DERECHO A SERVICIO.
+"apaterno" => "Kasher", 
+"nss" => "10101010103", 
+"curp" => "KALM790706HMCSGS00",
+"derecho" => false
